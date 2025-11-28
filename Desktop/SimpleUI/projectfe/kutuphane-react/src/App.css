@@ -1,0 +1,75 @@
+/* Yazı Tipi */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* NAVBAR */
+.navbar-custom {
+  background: linear-gradient(90deg, #007bff 0%, #6610f2 100%);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* KİTAP KARTLARI */
+.kitap-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.kitap-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card-header-custom {
+  background: linear-gradient(45deg, #007bff, #00d4ff);
+  color: white;
+  padding: 15px;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.action-btn {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.btn-edit { background-color: #ffc107; color: #333; margin-right: 5px;}
+.btn-edit:hover { background-color: #e0a800; transform: scale(1.1); }
+
+.btn-delete { background-color: #dc3545; color: white; }
+.btn-delete:hover { background-color: #c82333; transform: scale(1.1); }
+
+/* FOOTER (O istediğin havalı footer) */
+.footer-custom {
+  background: #1a1a2e;
+  color: white;
+  margin-top: auto; /* Sayfanın en altına iter */
+}
+
+.footer-link {
+  color: #a0a0a0;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+  transition: 0.3s;
+  cursor: pointer; /* İmleç el işareti olur */
+}
+
+.footer-link:hover {
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255,255,255,0.5);
+  transform: translateY(-3px);
+}
